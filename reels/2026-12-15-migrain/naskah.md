@@ -1,6 +1,6 @@
 # Naskah: Sentara 2 — Migrain (kartun flat)
 Suara: Petsreid - Expressive (sBBsTZT91A8v0u8A9aFz) · model eleven_v4 · bahasa Indonesia · 1 take, 60,1 dtk
-Video: 61,7 dtk · 1080x1920 · 30 fps · 11 adegan
+Video: 56,6 dtk (revisi: logo asli Sentara, nomor WA tidak disebut) · 1080x1920 · 30 fps · 11 adegan
 
 | # | Adegan | Kalimat VO | detik |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Video: 61,7 dtk · 1080x1920 · 30 fps · 11 adegan
 | 8 | TITIK 3 — punggung kaki, jempol & jari ke-2 disorot, titik di cekungan | Tiga, LR3, Taichong: cekungan antara jempol dan jari kedua kaki. Bantu tenangkan qi hati. | 32,6–40,1 |
 | 9 | PENTING — balon "Jangan tusuk jarum sendiri!", TERAPIS TERLATIH; "Nyeri berat / mendadak?", PERIKSAKAN KE DOKTER | Ingat, jangan tusuk jarum sendiri, serahkan ke terapis terlatih. Nyeri berat atau mendadak? Periksakan ke dokter. | 40,1–47,0 |
 | 10 | VIDEO BERIKUTNYA (teaser) — tanda tanya besar, tengkuk kaku, chip LEHER KAKU, TONTON BESOK! | Itu tadi migrain. Kalau leher kaku, titik mana yang dipakai? Tonton besok! | 47,0–51,7 |
-| 11 | BUTUH TERAPI DI RUMAH? — logo, HOMECARE, WA, terapis melambai | Sentara Akupunktur homecare, terapis datang ke rumah Anda. WA 0852-9256-6690. | 51,7–61,7 |
+| 11 | BUTUH TERAPI DI RUMAH? — logo asli Sentara, HOMECARE, terapis melambai | Sentara Akupunktur homecare, terapis datang ke rumah Anda. | 51,7–56,6 |
 
 ## Titik
 - GB8 Shuaigu — sisi kepala, di atas puncak telinga, ±1,5 cun (±2 jari) masuk garis rambut. Lazim untuk nyeri kepala sisi/sebelah (migrain).
