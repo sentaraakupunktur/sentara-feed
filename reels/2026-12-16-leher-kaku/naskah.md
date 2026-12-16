@@ -1,6 +1,6 @@
 # Naskah: Sentara 3 — Leher Kaku (kartun flat)
-Suara: Petsreid - Expressive (sBBsTZT91A8v0u8A9aFz) · model eleven_v4 · bahasa Indonesia · 1 take, 57,1 dtk
-Video: 59,4 dtk · 1080x1920 · 30 fps · 11 adegan
+Suara: Petsreid - Expressive (sBBsTZT91A8v0u8A9aFz) · model eleven_v4 · bahasa Indonesia · 1 take + 1 klip tambahan (adegan 9)
+Video: 64,8 dtk · 1080x1920 · 30 fps · 12 adegan (revisi: tambah saran di rumah atas permintaan user)
 
 | # | Adegan | Kalimat VO | detik |
 |---|---|---|---|
@@ -12,11 +12,15 @@ Video: 59,4 dtk · 1080x1920 · 30 fps · 11 adegan
 | 6 | TITIK 1 — kepala dari belakang | Satu, GB20, Fengchi: cekungan di bawah tulang tengkorak belakang. Bantu kendurkan otot leher. | 19,1–26,2 |
 | 7 | TITIK 2 — bahu dari belakang, chip "Ibu hamil: titik ini dihindari" | Dua, GB21, Jianjing: di puncak bahu, antara leher dan ujung bahu. Bantu redakan pundak tegang. | 26,2–33,9 |
 | 8 | TITIK 3 — punggung tangan, telunjuk & jari tengah disorot | Tiga, Luozhen: punggung tangan, di antara tulang jari telunjuk dan jari tengah. Bantu leher lebih mudah menoleh. | 33,9–41,0 |
-| 9 | PENTING | Ingat, jangan tusuk jarum sendiri, serahkan ke terapis terlatih. Nyeri berat atau menjalar ke lengan? Periksakan ke dokter. | 41,0–48,6 |
-| 10 | VIDEO BERIKUTNYA — bahu merah, tanda tanya, chip NYERI BAHU | Itu tadi leher kaku. Kalau bahu yang nyeri, titik mana yang dipakai? Tonton besok! | 48,6–53,8 |
-| 11 | BUTUH TERAPI DI RUMAH? — logo, HOMECARE, chip WA 0852-9256-6690 (tanpa suara) | Sentara Akupunktur homecare, terapis datang ke rumah Anda. | 53,8–59,4 |
+| 9 | COBA DI RUMAH — handuk hangat di leher, kepala menengok kanan-kiri; chip "maks. 15 menit, alasi handuk", "tahan 5 detik, ulangi 5 kali", JANGAN DIPAKSA | Di rumah, coba kompres hangat, lalu tengok kanan dan kiri perlahan. Jangan dipaksa. | 41,0–47,2 |
+| 10 | PENTING | Ingat, jangan tusuk jarum sendiri, serahkan ke terapis terlatih. Nyeri berat atau menjalar ke lengan? Periksakan ke dokter. | 47,2–54,8 |
+| 11 | VIDEO BERIKUTNYA — bahu merah, tanda tanya, chip NYERI BAHU | Itu tadi leher kaku. Kalau bahu yang nyeri, titik mana yang dipakai? Tonton besok! | 54,8–59,9 |
+| 12 | BUTUH TERAPI DI RUMAH? — logo, HOMECARE, chip WA 0852-9256-6690 (tanpa suara) | Sentara Akupunktur homecare, terapis datang ke rumah Anda. | 59,9–64,8 |
 
 ## Titik
 - GB20 Fengchi — cekungan di bawah tulang oksipital, antara otot sternokleidomastoid dan trapezius.
 - GB21 Jianjing — titik tengah garis C7 ke ujung luar akromion. Dihindari pada ibu hamil.
 - Luozhen (EX-UE8) — punggung tangan, antara metakarpal 2 & 3, ±0,5 cun di belakang sendi metakarpofalangeal.
+
+## Saran di rumah
+Acuan: leaflet nyeri leher King's College Hospital NHS (kompres maks. 15 menit, tidak langsung kena kulit; rotasi leher tahan 5 detik, sampai 5 kali) dan NHS (bantal rendah).
