@@ -1,5 +1,5 @@
 # Naskah: Sentara 4 — Nyeri Bahu (kartun flat)
-Suara: Petsreid - Expressive (sBBsTZT91A8v0u8A9aFz) · model eleven_v4 · bahasa Indonesia · 1 take + 1 klip tambahan (adegan 9)
+Suara: Petsreid - Expressive (sBBsTZT91A8v0u8A9aFz) · model eleven_v4 · bahasa Indonesia · 1 take + 2 klip tambahan (adegan 9 dan 11)
 Video: 65,0 dtk · 1080x1920 · 30 fps · 12 adegan (revisi user: adegan Sudut pandang TCM dihapus, peregangan ditambah) · hook, titik, dan teaser dari Kalender konten Sentara (2026-12-17)
 
 | # | Adegan | Kalimat VO | detik |
@@ -14,7 +14,7 @@ Video: 65,0 dtk · 1080x1920 · 30 fps · 12 adegan (revisi user: adegan Sudut p
 | 8 | COBA DI RUMAH — 1. Rapatkan belikat; chip "tahan 5 detik, ulangi 10 kali" | Di rumah, tarik kedua belikat ke belakang, tahan lima detik. | 36,6–40,2 |
 | 9 | COBA DI RUMAH — 2. Ayunan bandul; chip "tangan bertumpu di meja, ayun pelan ±5 kali", JANGAN DIPAKSA | Lalu bertumpu di meja, ayunkan lengan pelan seperti bandul, lima kali. Jangan dipaksa. | 40,2–46,7 |
 | 10 | PENTING — terapis terlatih, ibu hamil, IGD | Ingat, penusukan hanya oleh terapis terlatih. Ibu hamil, hindari Hegu. Nyeri bahu kiri disertai nyeri dada atau sesak? Segera ke IGD. | 46,7–56,3 |
-| 11 | VIDEO BERIKUTNYA — punggung bawah merah, tanda tanya | Itu tadi nyeri bahu. Besok kita bahas nyeri punggung bawah. Tunggu ya! | 56,3–60,9 |
+| 11 | VIDEO BERIKUTNYA — pinggang merah, tanda tanya | Itu tadi nyeri bahu. Besok kita bahas nyeri pinggang. Tunggu ya! | 56,3–60,9 |
 | 12 | BUTUH TERAPI DI RUMAH? — logo, HOMECARE, WA 0852-9256-6690 (nomor tanpa suara) | Sentara Akupunktur homecare, terapis datang ke rumah Anda. | 60,9–65,0 |
 
 ## Titik
