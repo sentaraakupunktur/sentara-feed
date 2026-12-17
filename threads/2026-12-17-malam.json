@@ -6,6 +6,7 @@
   "topik": "Pemicu bahu pegal: laptop, tas berat, atau posisi tidur (kalender konten)",
   "teks": "Malam begini, bahu siapa yang rasanya seperti habis memanggul galon? 😅\n\nPadahal seharian cuma duduk. Bahu yang lama menahan satu posisi memang bisa ikut tegang.\n\nBahu kamu paling sering pegal setelah apa?\n1. Lama di depan laptop\n2. Bawa tas berat sebelah\n3. Salah posisi tidur\n4. Gendong anak\n\nTulis nomornya di balasan. Video nyeri bahu hari ini ada di YouTube, TikTok, dan Facebook Sentara Akupunktur 💬",
   "jumlah_karakter": 404,
-  "status": "menunggu",
-  "disetujui": true
+  "status": "manual",
+  "disetujui": true,
+  "catatan_error": "Windsor create_text_post gagal: The requested resource does not exist"
 }
