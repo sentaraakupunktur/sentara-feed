@@ -3,8 +3,9 @@
   "slot": "pagi",
   "jam_tayang": "08.00",
   "topik": "Hari Ibu: bantu pekerjaan Ibu yang bikin tangan pegal",
-  "teks": "Selamat Hari Ibu. 💐\nPagi ini, coba satu hal kecil: bantu Ibu dengan pekerjaan yang paling bikin tangannya pegal, seperti memeras cucian atau mengangkat panci.\nTangan Ibu sudah bekerja bertahun-tahun untuk kita.\nApa yang kamu lakukan untuk Ibu hari ini?",
-  "jumlah_karakter": 252,
+  "teks": "Selamat Hari Ibu. 💐\nTangan yang dulu menyuapi kita, sekarang mungkin mulai gampang pegal.\n\nPagi ini, coba ambil alih satu pekerjaan Ibu:\n• memeras cucian\n• mengangkat panci atau galon\n• mengulek bumbu\n\nLalu pijat lembut telapak tangannya beberapa menit sambil ngobrol santai. Kalau nyerinya menetap atau bengkak, ajak periksa ke dokter ya.\n\nApa yang kamu lakukan untuk Ibu hari ini?",
+  "jumlah_karakter": 382,
   "status": "menunggu",
-  "sumber": "Kalender konten Sentara"
+  "sumber": "Kalender konten Sentara",
+  "disetujui": false
 }
