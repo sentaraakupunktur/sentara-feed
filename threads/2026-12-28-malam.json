@@ -6,7 +6,8 @@
   "topik": "Leher kaku, bahu berat, rahang pegal habis libur; terapis datang ke rumah",
   "teks": "Habis libur panjang, leher kaku dan bahu berat karena terlalu lama menunduk ke HP? Atau rahang pegal karena sering menggertakkan gigi?\nTerapis akupunktur Sentara bisa datang ke rumah Anda untuk membantu meredakan otot yang tegang, tanpa perlu antre.\nKonsultasi: WA 085292566690 📱",
   "jumlah_karakter": 279,
-  "status": "manual",
+  "status": "terposting",
   "disetujui": true,
-  "catatan": "Buffer create_post gagal: 504 (timeout). Tidak ada post baru di channel Threads saat dicek 19.01 WIB. Tidak diulang; perlu upload manual."
+  "catatan": "Percobaan pertama 19.00 gagal (Buffer 504). Dicoba ulang atas permintaan user; terkirim 20.18 WIB.",
+  "id_post": "6b3261882947d60420630c9a"
 }
