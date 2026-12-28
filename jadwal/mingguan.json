@@ -1,0 +1,85 @@
+{
+ "_catatan": "Sumber jadwal mingguan Senin-Minggu. Dibaca tugas video, feed, dan Reels; diisi ulang oleh evaluasi Minggu malam. Isi = data konten.",
+ "minggu": [
+  {
+   "mulai": "2026-12-28",
+   "sampai": "2027-01-03",
+   "video": [
+    {
+     "d": "2026-12-29",
+     "format": "kasus",
+     "topik": "Sakit gigi",
+     "hook": "Gigi cenat-cenut di tengah libur, dokter gigi tutup?",
+     "catatan": "Topik sesuai teaser video 28 Des. TANPA adegan/narasi/chip/teks teaser video berikutnya. Akupunktur hanya bisa jadi pendamping sementara; sumber nyeri tetap diperiksa dokter gigi."
+    },
+    {
+     "d": "2026-12-30",
+     "format": "mitos",
+     "topik": "Bekas bekam makin gelap, makin banyak penyakit?",
+     "hook": "Bekas bekamnya gelap banget. Penyakitnya parah?",
+     "catatan": "Verifikasi sebab bekas bekam dari sumber medis. Jangan merendahkan bekam; layanan Sentara juga bekam."
+    },
+    {
+     "d": "2026-12-31",
+     "format": "penasaran",
+     "topik": "Ditusuk jarum kok nggak berdarah?",
+     "siap": "reels/2026-12-31-ditusuk-jarum-nggak-berdarah"
+    },
+    {
+     "d": "2027-01-01",
+     "format": "cerita",
+     "topik": "Terapis datang ke rumah, ngapain aja?",
+     "hook": "Ting tong! Terapis akupunktur sudah di depan pintu. Terus ngapain?",
+     "catatan": "Tokoh fiksi, beri tulisan kecil 'ilustrasi'. Urutan umum: tanya keluhan & riwayat, siapkan jarum steril sekali pakai, terapi, istirahat sebentar. Tanpa harga, durasi, atau janji hasil karangan."
+    },
+    {
+     "d": "2027-01-02",
+     "format": "penasaran",
+     "topik": "Kenapa betis bisa kram tengah malam?",
+     "hook": "Lagi enak tidur, betis tiba-tiba mengeras. Kenapa, sih?",
+     "catatan": "Jangan memastikan satu sebab; sebutkan bahwa sebabnya sering tidak jelas bila didukung sumber."
+    },
+    {
+     "d": "2027-01-03",
+     "format": "organ",
+     "topik": "Ginjal curhat: cuma dikasih kopi & es teh",
+     "hook": "Dari pagi kopi, siang es teh. Air putihnya mana, Bos?",
+     "catatan": "Jangan menyatakan kopi/teh membuat dehidrasi atau merusak ginjal; pesannya gula dan kebiasaan minum air."
+    }
+   ],
+   "reels": [
+    {
+     "d": "2026-12-29",
+     "video": "2026-12-29"
+    },
+    {
+     "d": "2026-12-31",
+     "video": "2026-12-31"
+    },
+    {
+     "d": "2027-01-02",
+     "video": "2027-01-02"
+    }
+   ],
+   "feed": [
+    {
+     "d": "2026-12-30",
+     "jenis": "checklist",
+     "topik": "Checklist anti mual di perjalanan",
+     "hook": "Baru jalan sebentar, perut sudah mual?",
+     "catatan": "Duduk menghadap depan, lihat jauh ke depan, jangan membaca/main HP. Muntah terus atau tidak bisa minum: ke dokter."
+    },
+    {
+     "d": "2027-01-01",
+     "jenis": "checklist",
+     "topik": "5 cara pulihkan badan habis begadang",
+     "hook": "Tahun baru, badan malah lemas?",
+     "catatan": "Lemas berhari-hari tanpa sebab jelas: cek ke dokter."
+    }
+   ]
+  }
+ ],
+ "bank_ide": [
+  "mitos: Olahraga harus pegal baru ada hasil?"
+ ]
+}
