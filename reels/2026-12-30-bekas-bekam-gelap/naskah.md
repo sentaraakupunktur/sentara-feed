@@ -1,27 +1,27 @@
-# Arti warna bekas bekam (format mitos, revisi 2, 34,6 dtk)
+# Arti warna bekas bekam menurut TCM (revisi 3, 34,2 dtk)
 
-Tanggal: 2026-12-30 · Suara: ElevenLabs "Petsreid" (eleven_v4, 1 take, ±242 kredit) · Revisi atas permintaan user: "kurang mengedukasi, jelaskan saja warna-warna bekam". Versi 1 (29 dtk, ±200 kredit) diganti. Tanpa teaser video berikutnya. Tanpa tafsir warna versi TCM.
+Tanggal: 2026-12-30 · Suara: ElevenLabs "Petsreid" (eleven_v4, 1 take, ±224 kredit).
+Revisi atas permintaan user (live, 30 Des pagi): "kurang mengedukasi, jelaskan warna-warna bekam" lalu "bukan tergantung warna kulit, coba menurut TCM". Pengecualian dari aturan "tanpa sudut pandang TCM" khusus video ini atas permintaan user; tafsir TCM diberi label "menurut tradisi TCM · bukan diagnosis medis" dan ditutup dengan penjelasan medis. Klaim "racun" sengaja tidak dipakai. Versi 1 (mitos, 29 dtk) dan 2 (warna medis, 34,6 dtk) diganti.
 
 ## VO
-Bekas bekam kok warnanya beda-beda? Ungu gelap, berarti penyakitnya parah? Belum tentu. Hisapan cup memecah pembuluh darah kecil di bawah kulit, mirip memar. Warnanya bisa merah muda sampai ungu tua, tergantung kuatnya hisapan dan warna kulit. Saat sembuh, warnanya berubah: kebiruan, hijau, lalu kuning. Itu tanda tubuh sedang membersihkan darahnya. Biasanya pudar dalam satu sampai dua minggu. Ada luka bakar atau demam? Periksa ke dokter. Bekas bekammu warna apa? Tulis di komentar!
+Warna bekas bekam, artinya apa? Menurut pengobatan tradisional Tiongkok, begini. Merah muda: aliran darah dianggap lancar. Merah terang: tanda tegang atau cedera baru. Merah tua sampai ungu: dianggap ada sumbatan yang sudah lama. Saat pudar, jadi kuning kehijauan. Secara medis, ini pembuluh darah kecil yang pecah, dan biasanya hilang dalam satu sampai dua minggu. Ada luka bakar atau demam? Ke dokter. Bekas bekammu warna apa? Tulis di komentar!
 
 ## Adegan
 | # | detik | visual |
 |---|---|---|
-| 1 | 0–5,1 | punggung tengkurap dengan bekas beragam warna, teman berkaos oranye; chip WARNANYA BEDA-BEDA?, layar membeku + UNGU GELAP = PARAH? |
-| 2 | 5,1–6,2 | cap merah BELUM TENTU |
-| 3 | 6,2–10,4 | penampang kulit: cup menghisap, pembuluh kecil pecah; HISAPAN CUP, PEMBULUH DARAH KECIL PECAH, MIRIP MEMAR |
-| 4 | 10,4–15,6 | ARTI WARNANYA: bar gradasi merah muda→ungu tua, tiga bekas, chip "tergantung" KUATNYA HISAPAN + WARNA KULIT |
-| 5 | 15,6–22,9 | SAAT SEMBUH: satu bekas berubah ungu→kebiruan→hijau→kuning, garis waktu 4 warna, TUBUH MEMBERSIHKAN DARAH |
-| 6 | 22,9–25,95 | punggung memudar, kalender 1–2 MINGGU |
-| 7 | 25,95–28,9 | terapis, LUKA BAKAR / DEMAM → PERIKSA KE DOKTER |
-| 8 | 28,9–31,6 | tiga warna + "?" + TULIS DI KOMENTAR |
-| 9 | 31,6–34,6 | logo, HOMECARE, terapis datang ke rumah Anda, WA |
+| 1 | 0–2,5 | punggung tengkurap dengan bekas beragam warna, teman kaos oranye; chip ARTINYA APA? |
+| 2 | 2,5–5,6 | lampion, chip PENGOBATAN TRADISIONAL TIONGKOK, terapis menunjuk |
+| 3 | 5,6–16,4 | tiga baris warna (merah muda / merah terang / merah tua–ungu) + arti menurut TCM; label kecil "menurut tradisi TCM · bukan diagnosis medis" |
+| 4 | 16,4–18,95 | bekas berubah jadi KUNING KEHIJAUAN |
+| 5 | 18,95–25,4 | SECARA MEDIS: penampang kulit, PEMBULUH DARAH KECIL PECAH, BIASANYA HILANG 1–2 MINGGU |
+| 6 | 25,4–28,2 | LUKA BAKAR / DEMAM → PERIKSA KE DOKTER |
+| 7 | 28,2–31,2 | tiga warna + "?" + TULIS DI KOMENTAR |
+| 8 | 31,2–34,2 | logo, HOMECARE, terapis datang ke rumah Anda, WA |
 
 ## Fakta & sumber
-- Hisapan memecah pembuluh darah kecil di bawah kulit, mirip memar: Cleveland Clinic, Harvard Health.
-- Warna merah muda sampai ungu tua, tergantung warna kulit dan kuatnya tekanan/hisapan: WebMD ("light pink to dark purple, depending on your skin tone and how much pressure was used").
-- Perubahan warna saat sembuh (kebiruan → hijau → kuning) karena tubuh menyerap & mengurai darah yang keluar (hemoglobin → biliverdin hijau → bilirubin kuning): berlaku untuk memar (MedlinePlus, Healthline, The Scientist); bekas bekam disebut mirip memar. Penerapan urutan warna memar ke bekas bekam adalah penyederhanaan.
-- Pudar 1–2 minggu: Cleveland Clinic (WebMD: sekitar 1–10 hari).
-- "Belum tentu" (warna gelap ≠ penyakit parah): tidak ada sumber medis yang memakai warna sebagai tanda diagnosis; Thomson Medical: "Is darker cupping better? Not necessarily." Tafsir warna versi TCM (stagnasi dsb.) sengaja tidak dipakai.
+- Tafsir warna menurut TCM (merah muda = aliran lancar/sedikit stagnasi; merah terang = peradangan ringan atau cedera/tegang baru; merah tua–ungu = stagnasi lebih dalam/ketegangan kronis; kuning-kehijauan saat memudar = proses pembersihan): Thomson Medical (bagian "Chinese Medicine"). Ini tafsir tradisi, bukan bukti medis; hanya 1 sumber, perlu dicek terapis.
+- Secara medis bekas = pembuluh darah kecil pecah, mirip memar: Cleveland Clinic, Harvard Health.
+- Hilang 1–2 minggu: Cleveland Clinic (WebMD: ±1–10 hari).
+- Kuning kehijauan saat pudar juga sesuai proses penyembuhan memar (MedlinePlus).
 - Ke dokter bila luka bakar atau demam/tanda infeksi kulit: Cleveland Clinic.
+- Catatan: WebMD menyebut warna juga tergantung warna kulit dan tekanan hisapan; frasa "warna kulit" dihapus atas permintaan user.
