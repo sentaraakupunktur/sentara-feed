@@ -26,5 +26,7 @@
   "status_youtube": "menunggu",
   "status_tiktok": "terunggah",
   "tiktok_buffer_post_id": "6b35c7e25871fb99d5a50510",
-  "thumbnail_tiktok": "terpasang"
+  "thumbnail_tiktok": "terpasang",
+  "status_reels": "terunggah",
+  "reels_buffer_post_id": "6b35ce1c897ea29066db8a3a"
 }
