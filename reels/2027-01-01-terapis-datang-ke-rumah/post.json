@@ -23,9 +23,13 @@
     "https://my.clevelandclinic.org/health/treatments/4767-acupuncture",
     "https://www.nhs.uk/conditions/Acupuncture"
   ],
-  "status_youtube": "menunggu",
+  "status_youtube": "terunggah",
   "revisi": "1: tambah pemeriksaan, pemilihan terapi, tujuan terapi (permintaan user)",
   "status_tiktok": "terunggah",
   "tiktok_buffer_post_id": "6b37195c85d68a419cfdb858",
-  "thumbnail_tiktok": "terpasang"
+  "thumbnail_tiktok": "terpasang",
+  "youtube_video_id": "y_AiY9SF5tA",
+  "youtube_url": "https://www.youtube.com/shorts/y_AiY9SF5tA",
+  "youtube_tayang": "2027-01-02 10:00 WIB",
+  "thumbnail": "terpasang"
 }
