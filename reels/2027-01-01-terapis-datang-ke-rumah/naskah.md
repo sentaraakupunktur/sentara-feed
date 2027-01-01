@@ -1,25 +1,29 @@
-# Terapis datang ke rumah, ngapain aja? (format cerita, 34 dtk)
+# Terapis datang ke rumah, ngapain aja? (format cerita, 37,6 dtk) — revisi 1
 
+Revisi atas permintaan user: ditambah pemeriksaan, pemilihan terapi, dan tujuan terapi.
 Tokoh fiksi (Bu Rina), tulisan "ilustrasi · tokoh fiksi" tampil di layar; bukan testimoni.
 
-VO (Petsreid, eleven_v4, 1 take): Ting tong! Terapis akupunktur sudah di depan pintu. Terus, ngapain aja? Ini Bu Rina, bahunya pegal habis beres-beres. Pertama, ngobrol dulu: keluhannya apa, ada penyakit lain, atau obat yang rutin diminum? Lalu terapis membuka jarum steril sekali pakai, yang tipis seperti rambut. Terapi dilakukan sambil berbaring santai. Selesai, istirahat sebentar. Ada yang merasa rileks, ada juga yang segar. Kamu lebih suka terapi di rumah, atau di klinik? Tulis di komentar!
+VO (Petsreid, eleven_v4, 1 take): Ting tong! Terapis akupunktur sudah di depan pintu. Terus, ngapain aja? Ini Bu Rina, bahunya pegal habis beres-beres. Pertama, ngobrol dulu: keluhannya apa, ada penyakit lain, atau obat rutin? Lalu bahunya diperiksa: mana yang pegal, gerakan mana yang terbatas. Dari situ terapis memilih terapi yang cocok, dan menyepakati tujuannya, misalnya pegalnya berkurang. Jarum steril sekali pakai dibuka dari kemasan. Terapi sambil berbaring santai, lalu istirahat sebentar. Kamu pilih terapi di rumah, atau di klinik? Tulis di komentar!
 
 | # | detik | adegan |
 |---|---|---|
-| 1 | 0–3,5 | ruang tamu, "TING TONG!", pintu terbuka, terapis masuk membawa tas |
-| 2 | 3,5–8,2 | Bu Rina di sofa, bahu pegal (zigzag), chip "BU RINA" |
-| 3 | 8,2–14,5 | kamera mendekat, terapis dengan papan klip; chip KELUHANNYA APA? / PENYAKIT LAIN? / OBAT RUTIN? |
-| 4 | 14,5–19,2 | kemasan jarum dibuka, chip STERIL · SEKALI PAKAI, helai rambut "setipis rambut" |
-| 5 | 19,2–21,9 | Bu Rina berbaring santai, terapis di samping (tanpa detail jarum/titik) |
-| 6 | 21,9–26,7 | istirahat dengan secangkir minum, chip RILEKS / SEGAR |
-| 7 | 26,7–30,7 | kartu DI RUMAH vs DI KLINIK, TULIS DI KOMENTAR! |
-| 8 | 30,7–34 | logo, Sentara Akupunktur, HOMECARE, terapis datang ke rumah Anda, WA |
+| 1 | 0–3,4 | ruang tamu, "TING TONG!", pintu terbuka, terapis masuk membawa tas |
+| 2 | 3,4–8,2 | Bu Rina di sofa, bahu pegal, chip "BU RINA" |
+| 3 | 8,2–13,7 | ngobrol: KELUHANNYA APA? / PENYAKIT LAIN? / OBAT RUTIN? |
+| 4 | 13,7–17,9 | pemeriksaan: bahu menyala, Bu Rina mengangkat lengan (busur gerak) |
+| 5 | 17,9–23,9 | rencana terapi: PILIH TERAPI YANG COCOK, ikon sasaran + TUJUAN DISEPAKATI (misalnya: pegal berkurang) |
+| 6 | 23,9–26,9 | kemasan jarum dibuka, STERIL · SEKALI PAKAI |
+| 7 | 26,9–30,6 | berbaring santai, lalu istirahat sebentar |
+| 8 | 30,6–34,3 | DI RUMAH vs DI KLINIK, TULIS DI KOMENTAR! |
+| 9 | 34,3–37,6 | logo, HOMECARE, terapis datang ke rumah Anda, WA |
 
-Tanpa harga, durasi sesi, janji hasil, titik akupunktur, atau teaser video berikutnya.
+Tanpa harga, jumlah/durasi sesi, janji hasil, titik akupunktur, pemeriksaan ala TCM (lidah/nadi), atau teaser.
 
 ## Fakta & sumber
-- Praktisi menanyakan keluhan/kondisi; pasien perlu memberi tahu penyakit & obat yang sedang dipakai: Mayo Clinic ("may ask you about your symptoms, behaviors and lifestyle"), NHS ("tell your therapist if you have any medical conditions, are taking any medicines"), Cleveland Clinic.
-- Jarum steril, sekali pakai, setipis rambut: Cleveland Clinic ("sterile, disposable and as thin as a human hair"); Mayo ("Single-use, disposable needles are now the practice standard").
-- Terapi sambil berbaring: Mayo ("You lie on a padded table").
-- Sesudahnya ada yang rileks, ada yang segar: Mayo ("Some people feel relaxed and others feel energized").
-- Dibuang: "cuci tangan" (tidak ada di sumber yang dibaca).
+- Ditanya keluhan, penyakit & obat: Mayo Clinic ("may ask you about your symptoms, behaviors and lifestyle"), NHS ("tell your therapist if you have any medical conditions, are taking any medicines"), Cleveland Clinic ("will talk to you about your condition").
+- Pemeriksaan bagian yang sakit: Mayo ("may also closely examine: The parts of your body that are painful"); Cleveland ("they'll examine your body").
+- Memilih terapi yang cocok: Mayo ("To determine the type of acupuncture treatment that will help you the most"); Cleveland ("customize your treatment for your unique needs").
+- Tujuan terapi meredakan keluhan: Cleveland ("The goal of acupuncture is to relieve a health condition or symptom, such as pain"). "Disepakati bersama" = penyederhanaan, perlu dicek terapis.
+- Jarum steril sekali pakai: Cleveland ("sterile, disposable"), Mayo ("Single-use, disposable needles").
+- Berbaring: Mayo ("You lie on a padded table").
+- Tidak menunda ke dokter: Cleveland ("Don't use acupuncture to delay seeing a medical healthcare provider").
